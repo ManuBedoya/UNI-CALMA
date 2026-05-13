@@ -1,0 +1,48 @@
+---
+const reasons = [
+  {
+    emoji: '🎯',
+    title: 'Responde a una necesidad urgente',
+    description: 'El 73% de los estudiantes universitarios reporta niveles altos de estrés. UNI-CALMA nació para cambiar esa estadística, con soluciones concretas y no con parches.',
+    bg: 'var(--color-calma-100)',
+    border: 'var(--color-calma-400)',
+  },
+  {
+    emoji: '🌍',
+    title: 'Accesible para todos',
+    description: 'Sin barreras económicas ni de tiempo. UNI-CALMA está disponible cuando la necesitás, desde cualquier dispositivo, sin importar tu situación.',
+    bg: 'var(--color-menta-50)',
+    border: 'var(--color-menta-400)',
+  },
+  {
+    emoji: '🤝',
+    title: 'Promueve una cultura de apoyo',
+    description: 'Creemos que el éxito académico no debería costar tu salud mental. Promovemos una nueva cultura universitaria: exigente y humana al mismo tiempo.',
+    bg: 'var(--color-lavanda-100)',
+    border: 'var(--color-lavanda-400)',
+  },
+];
+---
+
+<section id="por-que" class="py-20 px-4" style="background: var(--color-calma-50);">
+  <div class="max-w-6xl mx-auto">
+    <div class="text-center mb-14">
+      <h2 class="text-3xl md:text-4xl font-bold mb-4" style="color: var(--color-texto);">
+        ¿Por qué UNI-CALMA?
+      </h2>
+      <p class="text-lg max-w-xl mx-auto" style="color: var(--color-texto-suave);">
+        No somos otra app más. Somos la respuesta a un problema real que nadie estaba resolviendo bien.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      {reasons.map((r) => (
+        <div class="rounded-2xl p-8 border-t-4" style={`background: ${r.bg}; border-color: ${r.border};`}>
+          <div class="text-4xl mb-4">{r.emoji}</div>
+          <h3 class="text-xl font-bold mb-3" style="color: var(--color-texto);">{r.title}</h3>
+          <p class="leading-relaxed" style="color: var(--color-texto-suave);">{r.description}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
